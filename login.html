@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التسجيل</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <h1><a href="index.html" class="logo">رفــــــــــق</a></h1>
+    </header>
+    <main class="auth-container-wrapper">
+        <section class="login-form active" id="login-form">
+            <h2>تسجيل الدخول</h2>
+            <form id="login-form-content">
+                <div class="form-group">
+                    <input type="email" id="login-email" placeholder="أدخل البريد الإلكتروني" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="أدخل كلمة المرور" required>
+                </div>
+                <button type="submit" class="auth-btn">تسجيل الدخول</button>
+                <p class="auth-toggle">لا تملك حسابًا؟ <a href="#" id="show-register">سجل الآن</a></p>
+            </form>
+        </section>
+
+        <section class="register-form" id="register-form">
+            <h2>إنشاء حساب</h2>
+            <form id="register-form-content">
+                <div class="form-group form-name-group">
+                    <input type="text" id="register-first-name" placeholder="الاسم الأول" required>
+                    <input type="text" id="register-last-name" placeholder="الاسم الأخير" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="register-email" placeholder="أدخل البريد الإلكتروني" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="register-password" placeholder="أدخل كلمة المرور" required>
+                </div>
+                <button type="submit" class="auth-btn">تسجيل</button>
+                <p class="auth-toggle">هل لديك حساب بالفعل؟ <a href="#" id="show-login">تسجيل الدخول</a></p>
+            </form>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
